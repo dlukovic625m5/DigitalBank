@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DigitalBank.DataAccess/DigitalBank.DataAccess.csproj" />
+  <Project Path="DigitalBank/DigitalBank.csproj" />
+</Solution>
